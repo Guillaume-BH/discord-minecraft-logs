@@ -1,0 +1,6 @@
+name: Nexoid-Server-Logs
+version: "${project.version}"
+author: Lastril
+main: fr.nexoid.server.SaverPlugin
+website: "${project.url}"
+description: "${project.description}"
